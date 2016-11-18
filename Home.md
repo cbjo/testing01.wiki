@@ -1,8 +1,5 @@
 Welcome to the testing01 wiki!  
   
- laskdj ölsdkjd aölkejfr wei aäfj -lskd aiöweoa dflk s
-söldkf aöwer fawäf lkfm löfkj awlrjf aregerg
+Create a paragraph, simply create a block of text that is not separated by one or more blank lines. Blocks of text separated by one or more blank lines will be parsed as paragraphs.  
+If you want to create a line break, end a line with two or more spaces, then hit Return/Enter.
 
-dölk aöri örej eroji er
-ar aerj öoaerji eröoi aro erre.  
-Ny rad
